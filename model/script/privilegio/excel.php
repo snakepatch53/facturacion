@@ -27,7 +27,7 @@ if (isset($_SESSION['usuario_id']) and isset($type)) {
     echo "PRODUCTOS" . $separator;
     echo "COMPRAS" . $separator;
     echo "VENTAS\n";
-    while ($privilegio_r = mysqli_fetch_assoc($privilegio_rs)) {
+    while ($privilegio_r = db_fetch_assoc($privilegio_rs)) {
         echo $privilegio_r['privilegio_nombre'] . $separator;
         echo (($privilegio_r['privilegio_informacion'] == 0) ? ('NO') : ('SI')) . $separator;
         echo (($privilegio_r['privilegio_privilegio'] == 0) ? ('NO') : ('SI')) . $separator;

@@ -26,7 +26,7 @@ $producto_salidaDao = new Producto_salidaDao();
 $producto_compraDao = new Producto_compraDao();
 $producto_ventaDao = new Producto_ventaDao();
 
-$informacion_r = mysqli_fetch_assoc($informacionDao->select());
+$informacion_r = db_fetch_assoc($informacionDao->select());
 
 date_default_timezone_set('America/Guayaquil');
 $date = date('Y-m-d');

@@ -35,11 +35,17 @@ class Producto_ventaDao
         $usuario_id
     ) {
         return $this->conn->query("
-            INSERT INTO producto_venta SET 
-                producto_venta_fecha='$producto_venta_fecha', 
-                producto_venta_iva='$producto_venta_iva',
-                cliente_id=$cliente_id, 
-                usuario_id=$usuario_id
+            INSERT INTO producto_venta (
+                producto_venta_fecha,
+                producto_venta_iva,
+                cliente_id,
+                usuario_id
+            ) VALUES (
+                '$producto_venta_fecha',
+                '$producto_venta_iva',
+                $cliente_id,
+                $usuario_id
+            )
         ");
     }
     public function delete($producto_venta_id)

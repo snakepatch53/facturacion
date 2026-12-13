@@ -21,7 +21,7 @@ if (isset($_SESSION['usuario_id']) and isset($type)) {
     echo "CODIGO".$separator;
     echo "PROVEEDOR".$separator;
     echo "BODEGA\n";
-    while ($r = mysqli_fetch_assoc($producto_rs)) {
+    while ($r = db_fetch_assoc($producto_rs)) {
         echo $r['producto_nombre'] . $separator;
         echo $r['producto_codigo'] . $separator;
         echo $r['proveedor_nombre'] . $separator;

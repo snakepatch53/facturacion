@@ -38,7 +38,7 @@ if (isset($_SESSION['usuario_id'])) {
                             <th>Descripción</th>
                         </tr>
     ';
-    while ($r = mysqli_fetch_assoc($bodega_rs)) {
+    while ($r = db_fetch_assoc($bodega_rs)) {
         $html .= '
             <tr>
                 <td>' . $r['bodega_nombre'] . '</td>

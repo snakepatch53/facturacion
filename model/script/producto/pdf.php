@@ -42,7 +42,7 @@ if (isset($_SESSION['usuario_id'])) {
                             <th>Bodega</th>
                         </tr>
     ';
-    while ($r = mysqli_fetch_assoc($producto_rs)) {
+    while ($r = db_fetch_assoc($producto_rs)) {
         $barcodeText = $r['producto_codigo'];
         $barcodeType = 'code128';
         $barcodeDisplay = 'horizontal';

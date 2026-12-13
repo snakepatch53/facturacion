@@ -20,7 +20,7 @@ if (isset($_SESSION['usuario_id']) and isset($type)) {
     echo "NOMBRE".$separator;
     echo "USUARIO\t".$separator;
     echo "PRIVILEGIO\n";
-    while ($r = mysqli_fetch_assoc($usuario_rs)) {
+    while ($r = db_fetch_assoc($usuario_rs)) {
         echo $r['usuario_nombre'] . $separator;
         echo $r['usuario_user'] . $separator;
         echo $r['privilegio_nombre'] . "\n";

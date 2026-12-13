@@ -28,11 +28,17 @@ class UsuarioDao
         $privilegio_id
     ) {
         return $this->conn->query("
-            INSERT INTO usuario SET 
-                usuario_nombre = '$usuario_nombre',
-                usuario_user = '$usuario_user',
-                usuario_pass = '$usuario_pass',
-                privilegio_id = '$privilegio_id'
+            INSERT INTO usuario (
+                usuario_nombre,
+                usuario_user,
+                usuario_pass,
+                privilegio_id
+            ) VALUES (
+                '$usuario_nombre',
+                '$usuario_user',
+                '$usuario_pass',
+                '$privilegio_id'
+            )
         ");
     }
     public function update( 

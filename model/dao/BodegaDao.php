@@ -13,9 +13,13 @@ class BodegaDao
     public function insert($bodega_nombre, $bodega_descripcion)
     {
         return $this->conn->query("
-            INSERT INTO bodega SET 
-                bodega_nombre = '$bodega_nombre',
-                bodega_descripcion = '$bodega_descripcion'
+            INSERT INTO bodega (
+                bodega_nombre,
+                bodega_descripcion
+            ) VALUES (
+                '$bodega_nombre',
+                '$bodega_descripcion'
+            )
         ");
     }
     public function update($bodega_nombre, $bodega_descripcion, $bodega_id)

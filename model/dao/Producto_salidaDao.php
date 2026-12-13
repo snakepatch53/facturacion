@@ -23,13 +23,21 @@ class Producto_salidaDao
         $producto_venta_id
     ) {
         return $this->conn->query("
-            INSERT INTO producto_salida SET 
-                producto_salida_fecha='$producto_salida_fecha', 
-                producto_salida_cantidad=$producto_salida_cantidad, 
-                producto_salida_precio=$producto_salida_precio, 
-                producto_salida_comision=$producto_salida_comision, 
-                producto_id=$producto_id, 
-                producto_venta_id=$producto_venta_id
+            INSERT INTO producto_salida (
+                producto_salida_fecha,
+                producto_salida_cantidad,
+                producto_salida_precio,
+                producto_salida_comision,
+                producto_id,
+                producto_venta_id
+            ) VALUES (
+                '$producto_salida_fecha',
+                $producto_salida_cantidad,
+                $producto_salida_precio,
+                $producto_salida_comision,
+                $producto_id,
+                $producto_venta_id
+            )
         ");
     }
     public function update(

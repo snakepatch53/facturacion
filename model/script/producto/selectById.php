@@ -13,7 +13,7 @@ if (isset($_POST['producto_id'])) {
 $producto_id = $_POST['producto_id'];
 $rs = $_entity->selectById($producto_id);
 $array = array();
-while($r = mysqli_fetch_assoc($rs)) {
+while($r = db_fetch_assoc($rs)) {
 $array[] = $r;
 }
 echo json_encode($array);

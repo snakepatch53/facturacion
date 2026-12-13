@@ -11,7 +11,7 @@ include './../../dao/PrivilegioDao.php';
 $privilegioDao = new PrivilegioDao();
 $rs = $privilegioDao->select();
 $array = array();
-while ($r = mysqli_fetch_assoc($rs)) {
+while ($r = db_fetch_assoc($rs)) {
     $array[] = $r;
 }
 echo json_encode($array);

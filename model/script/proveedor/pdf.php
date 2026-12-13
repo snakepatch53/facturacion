@@ -41,7 +41,7 @@ if (isset($_SESSION['usuario_id'])) {
                             <th>Ruc</th>
                         </tr>
     ';
-    while ($r = mysqli_fetch_assoc($proveedor_rs)) {
+    while ($r = db_fetch_assoc($proveedor_rs)) {
         $html .= '
             <tr>
                 <td>' . $r['proveedor_nombre'] . '</td>

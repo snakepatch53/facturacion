@@ -19,7 +19,7 @@ if (isset($_SESSION['usuario_id']) and isset($type)) {
     $bodega_rs = $bodegaDao->select();
     echo "NOMBRE".$separator;
     echo "DESCRIPCION\n";
-    while ($r = mysqli_fetch_assoc($bodega_rs)) {
+    while ($r = db_fetch_assoc($bodega_rs)) {
         echo $r['bodega_nombre'] . $separator;
         echo $r['bodega_descripcion'] . "\n";
     }

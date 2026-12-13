@@ -41,7 +41,7 @@ if (isset($_SESSION['usuario_id'])) {
                             <th>Contacto</th>
                         </tr>
     ';
-    while ($r = mysqli_fetch_assoc($cliente_rs)) {
+    while ($r = db_fetch_assoc($cliente_rs)) {
         $html .= '
             <tr>
                 <td>' . $r['cliente_nombre1'] . ' ' . $r['cliente_apellido1'] . '</td>

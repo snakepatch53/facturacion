@@ -11,7 +11,7 @@ include './../../dao/Producto_salidaDao.php';
 $_entity = new Producto_salidaDao();
 $rs = $_entity->select();
 $array = array();
-while($r = mysqli_fetch_assoc($rs)) {
+while($r = db_fetch_assoc($rs)) {
 $array[] = $r;
 }
 echo json_encode($array);

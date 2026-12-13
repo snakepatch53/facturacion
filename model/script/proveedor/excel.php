@@ -22,7 +22,7 @@ if (isset($_SESSION['usuario_id']) and isset($type)) {
     echo "DIRECCION" . $separator;
     echo "CONTACTO" . $separator;
     echo "RUC\n";
-    while ($r = mysqli_fetch_assoc($proveedor_rs)) {
+    while ($r = db_fetch_assoc($proveedor_rs)) {
         echo $r['proveedor_nombre'] . $separator;
         echo $r['proveedor_ciudad'] . $separator;
         echo $r['proveedor_direccion'] . $separator;

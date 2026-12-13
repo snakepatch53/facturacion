@@ -14,8 +14,8 @@ if (isset($_POST['usuario_user']) and isset($_POST['usuario_pass'])) {
     $usuario_user = $_POST['usuario_user'];
     $usuario_pass = md5($_POST['usuario_pass']);
     $usuario_rs = $_entity->login($usuario_user, $usuario_pass);
-    if (mysqli_num_rows($usuario_rs)) {
-        $usuario_r = mysqli_fetch_assoc($usuario_rs);
+    if (db_num_rows($usuario_rs)) {
+        $usuario_r = db_fetch_assoc($usuario_rs);
         if ($usuario_r['usuario_user'] == $usuario_user and $usuario_r['usuario_pass'] == $usuario_pass) {
             $_SESSION['usuario_id'] = $usuario_r['usuario_id'];
             $_SESSION['usuario_nombre'] = $usuario_r['usuario_nombre'];

@@ -12,7 +12,7 @@ $producto_entradaDao = new Producto_entradaDao();
 $producto_compra_rs = $producto_compraDao->select();
 $producto_entrada_rs = $producto_entradaDao->select();
 $producto_compra_array = array();
-while ($producto_compra_r = mysqli_fetch_assoc($producto_compra_rs)) {
+while ($producto_compra_r = db_fetch_assoc($producto_compra_rs)) {
     $producto_compra_r = getProducto_entrada_array($producto_compra_r['producto_compra_id'], $producto_entrada_rs, $producto_compra_r);
     $producto_compra_array[] = $producto_compra_r;
 }

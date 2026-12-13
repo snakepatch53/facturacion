@@ -1,10 +1,10 @@
 <?php
 function getProducto_entrada_array($producto_compra_id, $producto_entrada_rs, $producto_compra_r)
 {
-    mysqli_data_seek($producto_entrada_rs, 0);
+    db_data_seek($producto_entrada_rs, 0);
     $totalPrice = 0;
     $producto_entrada_array = array();
-    while ($producto_entrada_r = mysqli_fetch_assoc($producto_entrada_rs)) {
+    while ($producto_entrada_r = db_fetch_assoc($producto_entrada_rs)) {
         if ($producto_compra_id == $producto_entrada_r['producto_compra_id']) {
             $product_price = $producto_entrada_r['producto_entrada_precio'];
             $totalPrice += ($product_price * $producto_entrada_r['producto_entrada_cantidad']);
@@ -23,7 +23,7 @@ function getProductoCompra_array($producto_compraDao, $producto_entradaDao)
     $producto_compra_rs = $producto_compraDao->select();
     $producto_entrada_rs = $producto_entradaDao->select();
     $producto_compra_array = array();
-    while ($producto_compra_r = mysqli_fetch_assoc($producto_compra_rs)) {
+    while ($producto_compra_r = db_fetch_assoc($producto_compra_rs)) {
         $producto_compra_r = getProducto_entrada_array($producto_compra_r['producto_compra_id'], $producto_entrada_rs, $producto_compra_r);
         $producto_compra_array[] = $producto_compra_r;
     }

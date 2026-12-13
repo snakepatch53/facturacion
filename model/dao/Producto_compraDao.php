@@ -37,11 +37,17 @@ class Producto_compraDao
         $usuario_id
     ) {
         return $this->conn->query("
-            INSERT INTO producto_compra SET 
-                producto_compra_fecha='$producto_compra_fecha', 
-                producto_compra_iva=$producto_compra_iva, 
-                proveedor_id=$proveedor_id, 
-                usuario_id=$usuario_id 
+            INSERT INTO producto_compra (
+                producto_compra_fecha,
+                producto_compra_iva,
+                proveedor_id,
+                usuario_id
+            ) VALUES (
+                '$producto_compra_fecha',
+                $producto_compra_iva,
+                $proveedor_id,
+                $usuario_id
+            )
         ");
     }
     public function update(

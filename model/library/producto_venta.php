@@ -1,8 +1,8 @@
 <?php
 function getCliente($cliente_id, $cliente_rs)
 {
-    mysqli_data_seek($cliente_rs, 0);
-    while ($cliente_r = mysqli_fetch_assoc($cliente_rs)) {
+    db_data_seek($cliente_rs, 0);
+    while ($cliente_r = db_fetch_assoc($cliente_rs)) {
         if ($cliente_id == $cliente_r['cliente_id']) {
             return $cliente_r;
         }
@@ -11,10 +11,10 @@ function getCliente($cliente_id, $cliente_rs)
 }
 function getProducto_salida_array($producto_venta_id, $producto_salida_rs, $producto_venta_r)
 {
-    mysqli_data_seek($producto_salida_rs, 0);
+    db_data_seek($producto_salida_rs, 0);
     $totalPrice = 0;
     $producto_salida_array = array();
-    while ($producto_salida_r = mysqli_fetch_assoc($producto_salida_rs)) {
+    while ($producto_salida_r = db_fetch_assoc($producto_salida_rs)) {
         if ($producto_venta_id == $producto_salida_r['producto_venta_id']) {
             $product_price = $producto_salida_r['producto_salida_precio'];
             $totalPrice += ($product_price * $producto_salida_r['producto_salida_cantidad']);
@@ -47,7 +47,7 @@ function getProductoVenta_array($producto_ventaDao, $producto_salidaDao, $client
     $producto_salida_rs = $producto_salidaDao->select();
     $cliente_rs = $clienteDao->select();
     $producto_venta_array = array();
-    while ($producto_venta_r = mysqli_fetch_assoc($producto_venta_rs)) {
+    while ($producto_venta_r = db_fetch_assoc($producto_venta_rs)) {
         if ($producto_venta_r['cliente_id'] != 0) {
             $cliente = getCliente($producto_venta_r['cliente_id'], $cliente_rs);
             foreach ($cliente_campos as $index => $cliente_campos_r) {
@@ -67,8 +67,8 @@ function getProductoVenta_array($producto_ventaDao, $producto_salidaDao, $client
 
 function getProducto($producto_rs, $producto_id)
 {
-    mysqli_data_seek($producto_rs, 0);
-    while ($r = mysqli_fetch_assoc($producto_rs)) {
+    db_data_seek($producto_rs, 0);
+    while ($r = db_fetch_assoc($producto_rs)) {
         if ($r['producto_id'] == $producto_id) {
             return $r;
         }

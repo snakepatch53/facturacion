@@ -2,7 +2,7 @@
 include('model/dao/Mysql.php');
 include('model/dao/InformacionDao.php');
 $informacionDao = new InformacionDao();
-$informacion_r = mysqli_fetch_assoc($informacionDao->select());
+$informacion_r = db_fetch_assoc($informacionDao->select());
 date_default_timezone_set('America/Guayaquil');
 $date = date('Y-m-d');
 $dateTime = date('Y-m-d H:i:s');

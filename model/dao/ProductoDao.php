@@ -38,15 +38,25 @@ class ProductoDao
         $bodega_id
     ) {
         return $this->conn->query("
-            INSERT INTO producto SET 
-                producto_nombre='$producto_nombre', 
-                producto_codigo='$producto_codigo', 
-                producto_marca='$producto_marca', 
-                producto_modelo='$producto_modelo', 
-                producto_elaboracion='$producto_elaboracion', 
-                producto_vencimiento='$producto_vencimiento', 
-                producto_descripcion='$producto_descripcion',
-                bodega_id='$bodega_id'
+            INSERT INTO producto (
+                producto_nombre,
+                producto_codigo,
+                producto_marca,
+                producto_modelo,
+                producto_elaboracion,
+                producto_vencimiento,
+                producto_descripcion,
+                bodega_id
+            ) VALUES (
+                '$producto_nombre',
+                '$producto_codigo',
+                '$producto_marca',
+                '$producto_modelo',
+                '$producto_elaboracion',
+                '$producto_vencimiento',
+                '$producto_descripcion',
+                '$bodega_id'
+            )
         ");
     }
     public function update(

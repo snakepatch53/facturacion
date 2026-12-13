@@ -13,7 +13,7 @@ if (isset($_POST['cliente_id'])) {
 $cliente_id = $_POST['cliente_id'];
 $rs = $_entity->selectById($cliente_id);
 $array = array();
-while($r = mysqli_fetch_assoc($rs)) {
+while($r = db_fetch_assoc($rs)) {
 $array[] = $r;
 }
 echo json_encode($array);

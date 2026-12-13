@@ -1,0 +1,4 @@
+# Archivos generados en tiempo de ejecución
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

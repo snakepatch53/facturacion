@@ -2,10 +2,10 @@
 if (empty($proyect)) {
     header("location:/");
 }
-// $usuario_count = mysqli_num_rows($usuarioDao->select());
-// $bodega_count = mysqli_num_rows($bodegaDao->select());
-// $proveedor_count = mysqli_num_rows($proveedorDao->select());
-// $cliente_count = mysqli_num_rows($clienteDao->select());
+// $usuario_count = db_num_rows($usuarioDao->select());
+// $bodega_count = db_num_rows($bodegaDao->select());
+// $proveedor_count = db_num_rows($proveedorDao->select());
+// $cliente_count = db_num_rows($clienteDao->select());
 ?>
 <!DOCTYPE html>
 <html lang="es">

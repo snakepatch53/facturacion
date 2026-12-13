@@ -8,7 +8,7 @@ if (isset($_POST['informacion_id'])) {
     $informacion_id = $_POST['informacion_id'];
     $rs = $_entity->selectById($informacion_id);
     $array = array();
-    while ($r = mysqli_fetch_assoc($rs)) {
+    while ($r = db_fetch_assoc($rs)) {
         $array[] = $r;
     }
     echo json_encode($array);

@@ -40,7 +40,7 @@ if (isset($_SESSION['usuario_id'])) {
                             <th>Privilegio</th>
                         </tr>
     ';
-    while ($r = mysqli_fetch_assoc($usuario_rs)) {
+    while ($r = db_fetch_assoc($usuario_rs)) {
         $src_foto = "view/src/img/user.png";
         if ($r['usuario_foto'] != null) {
             $src_foto = "view/src/file/usuario_foto/" . $r['usuario_foto'];

@@ -46,7 +46,7 @@ if (isset($_SESSION['usuario_id'])) {
                             <th>Ventas</th>
                         </tr>
     ';
-    while ($privilegio_r = mysqli_fetch_assoc($privilegio_rs)) {
+    while ($privilegio_r = db_fetch_assoc($privilegio_rs)) {
         $html .= '
             <tr>
                 <td>' . $privilegio_r['privilegio_nombre'] . '</td>

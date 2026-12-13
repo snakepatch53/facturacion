@@ -28,17 +28,29 @@ class PrivilegioDao
         $privilegio_venta
     ) {
         return $this->conn->query("
-            INSERT INTO privilegio SET 
-                privilegio_nombre = '$privilegio_nombre',
-                privilegio_informacion = '$privilegio_informacion',
-                privilegio_privilegio = '$privilegio_privilegio',
-                privilegio_usuario = '$privilegio_usuario',
-                privilegio_bodega = '$privilegio_bodega',
-                privilegio_proveedor = '$privilegio_proveedor',
-                privilegio_cliente = '$privilegio_cliente',
-                privilegio_producto = '$privilegio_producto',
-                privilegio_compra = '$privilegio_compra',
-                privilegio_venta = '$privilegio_venta'
+            INSERT INTO privilegio (
+                privilegio_nombre,
+                privilegio_informacion,
+                privilegio_privilegio,
+                privilegio_usuario,
+                privilegio_bodega,
+                privilegio_proveedor,
+                privilegio_cliente,
+                privilegio_producto,
+                privilegio_compra,
+                privilegio_venta
+            ) VALUES (
+                '$privilegio_nombre',
+                '$privilegio_informacion',
+                '$privilegio_privilegio',
+                '$privilegio_usuario',
+                '$privilegio_bodega',
+                '$privilegio_proveedor',
+                '$privilegio_cliente',
+                '$privilegio_producto',
+                '$privilegio_compra',
+                '$privilegio_venta'
+            )
         ");
     }
     public function update( 

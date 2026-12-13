@@ -22,7 +22,7 @@ if (isset($_SESSION['usuario_id']) and isset($type)) {
     echo "CIUDAD" . $separator;
     echo "DIRECCION" . $separator;
     echo "CONTACTO\n";
-    while ($r = mysqli_fetch_assoc($cliente_rs)) {
+    while ($r = db_fetch_assoc($cliente_rs)) {
         echo $r['cliente_nombre1'] . " " . $r['cliente_apellido1'] . $separator;
         echo $r['cliente_cedula'] . $separator;
         echo $r['cliente_ciudad'] . $separator;
