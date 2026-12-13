@@ -17,8 +17,16 @@ class Mysql
     }
     public function conectar()
     {
-        $this->conn = mysqli_connect("localhost", "root", "", "facturacion");
-        mysqli_set_charset($this->conn, "utf8");
+        try {
+            $this->conn = mysqli_connect("127.0.0.1", "root", "root", "facturacion", 3306);
+        } catch (mysqli_sql_exception $e) {
+            throw new RuntimeException(
+                'No se pudo conectar a la base de datos "facturacion": ' . $e->getMessage(),
+                0,
+                $e
+            );
+        }
+        mysqli_set_charset($this->conn, "utf8mb4");
         return $this->conn;
     }
     private function desconectar()

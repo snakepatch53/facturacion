@@ -3,9 +3,8 @@ config = {
     host: "localhost",
     proyect: "facturacion",
     getUrl: () => {
-        //return `${ config.protocol }://${ config.host }/${ config.proyect }/`;
-        // return `https://asistencia.moronanet.com/`;
-        return `http://localhost/old/facturacion/`;
+        // Base URL dinamica: funciona en cualquier host/puerto donde se sirva la app.
+        return `${window.location.origin}/`;
     },
 };
 

@@ -1,4 +1,3 @@
-                            
 <?php
 
 class ProveedorDao{
@@ -24,6 +23,3 @@ return $this->conn->query("DELETE FROM proveedor WHERE proveedor_id = $proveedor
 
 
 }
-?>
-            
-                        

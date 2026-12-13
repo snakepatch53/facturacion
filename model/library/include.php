@@ -34,6 +34,7 @@ $dateTime = date('Y-m-d H:i:s');
 
 if (empty($_SESSION['usuario_id'])) {
     header('location: ./login');
+    exit;
 }
 
 

@@ -1,4 +1,3 @@
-
 <?php
 // Mapeo de cliente
 $cliente_campos = [

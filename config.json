@@ -7,5 +7,5 @@
     "root_js": "./control/script/",
     "root_src": "./view/src/",
     "root_file": "./view/src/file/",
-    "root_absolute": "https://facturacion.moronanet.com"
+    "root_absolute": "http://localhost:8000/"
 }

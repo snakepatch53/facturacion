@@ -1,4 +1,3 @@
-
 <?php
 
 include './../../dao/Mysql.php';

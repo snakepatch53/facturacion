@@ -4,7 +4,7 @@ header('Access-Control-Allow-Origin: *');
 include './../../dao/Mysql.php';
 include './../../dao/Producto_compraDao.php';
 include './../../dao/Producto_entradaDao.php';
-include './../../dao/proveedorDao.php';
+include './../../dao/ProveedorDao.php';
 include './../../library/producto_compra.php';
 include './../../library/numero.php';
 $producto_compraDao = new Producto_compraDao();

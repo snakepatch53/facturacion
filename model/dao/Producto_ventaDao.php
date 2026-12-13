@@ -1,4 +1,3 @@
-                            
 <?php
 
 class Producto_ventaDao
@@ -48,6 +47,3 @@ class Producto_ventaDao
         return $this->conn->query("DELETE FROM producto_venta WHERE producto_venta_id = $producto_venta_id ");
     }
 }
-?>
-            
-                        

@@ -1,4 +1,3 @@
-                            
 <?php
 
 class ClienteDao{
@@ -24,6 +23,3 @@ return $this->conn->query("DELETE FROM cliente WHERE cliente_id = $cliente_id ")
 
 
 }
-?>
-            
-                        

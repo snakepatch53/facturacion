@@ -1,6 +1,6 @@
-DROP DATABASE facturacion;
+DROP DATABASE IF EXISTS facturacion;
 
-CREATE DATABASE facturacion;
+CREATE DATABASE facturacion CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 USE facturacion;
 
